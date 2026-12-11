@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|c:\\users\\yk\\source\\repos\\mssa assignments\\mssaweek4\\assignment4.1.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|c:\\users\\yk\\source\\repos\\mssa assignments\\mssaweek4\\assignment4.1.2\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|c:\\users\\yk\\source\\repos\\mssa assignments\\mssaweek4\\assignment4.1.2\\icalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:icalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|c:\\users\\yk\\source\\repos\\mssa assignments\\mssaweek4\\assignment4.1.2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|c:\\users\\yk\\source\\repos\\mssa assignments\\mssaweek4\\assignment4.1.2\\math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF73E1F-32CA-BA49-32D2-149025897830}|Assignment4.1.2.csproj|solutionrelative:math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DFA6D7-BF9A-4539-AAB7-0A05E40BF533}|Assignment4.1.2.csproj|C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F9DFA6D7-BF9A-4539-AAB7-0A05E40BF533}|Assignment4.1.2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Math.cs",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Math.cs",
+              "RelativeDocumentMoniker": "Math.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Math.cs",
+              "RelativeToolTip": "Math.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:32:07.728Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:09:49.53Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAYwJ4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:37:30.762Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-12-01T20:24:51.228Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICalculator.cs",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\ICalculator.cs",
+              "RelativeDocumentMoniker": "ICalculator.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\ICalculator.cs",
+              "RelativeToolTip": "ICalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:23:48.175Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:30:25.397Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\YK\\source\\repos\\MSSA Assignments\\MSSAWeek4\\Assignment4.1.2\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:30:00.61Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

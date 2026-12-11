@@ -1,0 +1,16 @@
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.exe
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.deps.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.runtimeconfig.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.runtimeconfig.dev.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\bin\Debug\net11.0\ChallengeLab4.1.pdb
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.AssemblyInfoInputs.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.AssemblyInfo.cs
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.csproj.CoreCompileInputs.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\refint\ChallengeLab4.1.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.pdb
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ChallengeLab4.1.genruntimeconfig.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\ref\ChallengeLab4.1.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek4\ChallengeLab4.1\obj\Debug\net11.0\Challeng.577DDA54.Up2Date
